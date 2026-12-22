@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Разбор Instagram карате</title>
+<meta name="claude:search" content="Разбор Instagram-аккаунтов карате-клубов и тренеров: какие ролики залетают, во сколько раз сильнее обычных, выводы и примеры аккаунтов для подражания. Страница-отчёт с диаграммой, таблицами и шаблоном подписи. Похоже на аналитический отчёт или медиакит.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08132b);--ink:light-dark(#0d1526,#eef2fa);--mut:light-dark(#4a5568,#a9b4c8);--blue:light-dark(#0b3a82,#6f9cf0);--field:light-dark(#0b3a82,#0f2556);--soft:light-dark(#eef3fc,#0f1d3d);--line:light-dark(#d9e2f1,#22345e);--acc:#f2b705}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:800}
+h3{font-size:19px}
+p{margin:0 0 .8em;max-width:70ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--field);color:#fff}
+.hero p{color:#dbe5f8}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+.figs{display:flex;flex-wrap:wrap;gap:24px;margin-top:20px}
+.figs b{display:block;font:800 34px/1 Montserrat,sans-serif;color:var(--acc)}
+.figs span{font-size:14px;color:#dbe5f8}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:10px;align-items:center}
+.bar .t{font-size:14px;margin-bottom:3px;color:#e8eefb}
+.bar .t i{font-style:normal;color:#a9bde6}
+.bar .tr{height:12px;background:rgba(255,255,255,.12);border-radius:6px}
+.bar .f{height:100%;background:#fff;border-radius:6px;min-width:6px}
+.bar.hot .f{background:var(--acc)}
+.bar .n{font:700 17px Montserrat,sans-serif;text-align:right}
+.note{font-size:13px;color:#a9bde6;margin-top:12px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);white-space:nowrap}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:10px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--soft)}
+@media(max-width:900px){nav{position:static}}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.alt{background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.pt{padding:18px 0;border-top:2px solid var(--blue)}
+.pt b{color:var(--blue)}
+.big{font:800 22px/1.2 Montserrat,sans-serif;color:var(--blue);display:block;margin-bottom:6px}
+.acc{display:grid;gap:0}
+.ac{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+@media(max-width:640px){.ac{grid-template-columns:minmax(0,1fr);gap:4px}}
+.ac h3{margin:0;font-size:17px}
+.ac .m{font-size:14px;color:var(--mut)}
+.ac.bad h3{color:#c0392b}
+.funnel{display:grid;gap:14px}
+.fr .lbl{font-weight:600;margin-bottom:5px}
+.stk{display:flex;height:34px;border-radius:8px;overflow:hidden;font:700 14px Montserrat,sans-serif}
+.stk div{display:flex;align-items:center;justify-content:center;color:#fff;white-space:nowrap}
+.s1{background:var(--blue)}.s2{background:#5b82c9}.s3{background:var(--acc);color:#1a1300!important}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mut);margin-top:6px}
+.tpl{background:var(--soft);border-radius:10px;padding:16px;font-size:16px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--blue);color:#fff;cursor:pointer;margin-top:10px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="in grid">
+  <div>
+   <h1>Юмор и советы родителям залетают в сотни раз сильнее, чем «набор открыт»</h1>
+   <p>Разбор Instagram карате-клубов Астаны и лучших аккаунтов тренеров мира. Данные собраны через Apify 21 декабря 2026.</p>
+   <div class="figs">
+    <div><b>38</b><span>аккаунтов Астаны</span></div>
+    <div><b>~300</b><span>роликов с просмотрами</span></div>
+    <div><b>1–3 тыс</b><span>обычный ролик клуба</span></div>
+   </div>
+  </div>
+  <div>
+   <div class="bars" id="bars"></div>
+   <p class="note">Во сколько раз ролик набрал больше обычного ролика этого же аккаунта. Жёлтым отмечены форматы, которые ты можешь снять уже сейчас, без детей в кадре.</p>
+  </div>
+ </div>
+</header>
+
+<nav><div class="scroll">
+ <a href="#astana">Клубы Астаны</a><a href="#top">Топ роликов</a><a href="#vyvody">Выводы</a><a href="#tebe">Что это значит для тебя</a><a href="#trenery">Тренеры</a><a href="#kluby">Клубы</a><a href="#dva">Два аккаунта</a><a href="#procenty">Проценты</a>
+</div></nav>
+
+<section class="band" id="astana"><div class="in">
+ <h2>Большинство клубов Астаны постят раз в неделю и реже</h2>
+ <p>Обычный ролик даже у аккаунтов с тысячами подписчиков набирает 1–3 тысячи просмотров. Поэтому 0 подписчиков ничего не решает: один удачный ролик сразу даёт тысячи просмотров из Астаны. Чаще конкурентов постит только Jenis.</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Аккаунт</th><th>Подписчики</th><th>Постов в неделю</th><th>Обычный ролик</th><th>Заметка</th></tr></thead>
+  <tbody id="astT"></tbody>
+ </table></div>
+</div></section>
+
+<section class="band alt" id="top"><div class="in">
+ <h2>Залетают юмор, «жиза» и короткие советы текстом</h2>
+ <p class="mut">Я вижу подписи, цифры и длину, но не сам видеоряд. Открой топ-10 в Instagram и посмотри глазами: это 10 минут.</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Во сколько раз</th><th>Просмотры</th><th>Аккаунт</th><th>О чём</th><th>Длина</th></tr></thead>
+  <tbody id="topT"></tbody>
+ </table></div>
+</div></section>
+
+<section class="band" id="vyvody"><div class="in">
+ <h2>9 выводов из данных</h2>
+ <div class="cols" id="vy"></div>
+</div></section>
+
+<section class="band alt" id="tebe"><div class="in">
+ <h2>Твои три главных формата можно снимать уже завтра</h2>
+ <div class="cols">
+  <div class="pt"><span class="big">1. Тренерский юмор и «жиза»</span>Со своим лицом. Детей в кадре не нужно, значит и согласия родителей тоже. Типы родителей, «последний круг», «5 лет и 13 лет».</div>
+  <div class="pt"><span class="big">2. Советы родителям текстом</span>9–20 секунд, текст на экране. «Что нельзя говорить ребёнку после проигрыша».</div>
+  <div class="pt"><span class="big">3. Ценности и прозрачность</span>Монолог в камеру и твоя фишка: сообщение родителям после каждой тренировки. Так в Астане не делает никто.</div>
+ </div>
+ <p class="mut" style="margin-top:18px">Самые залетающие ролики с детьми (1–3 млн) — только после открытия группы и только с согласия родителей. Постить чаще конкурентов: даже 1 ролик в день — это больше, чем у всех, кроме Jenis.</p>
+</div></section>
+
+<section class="band" id="trenery"><div class="in">
+ <h2>Личные аккаунты тренеров: люди идут к человеку, а не к вывеске</h2>
+ <p class="mut">Это примеры для @aldiyar.sensei. Все ники проверены, цифры на 21.12.2026.</p>
+ <div class="acc" id="trT"></div>
+</div></section>
+
+<section class="band alt" id="kluby"><div class="in">
+ <h2>Аккаунты клубов: понятная шапка, шаблон подписи и соавторство</h2>
+ <p class="mut">Это примеры для аккаунта Samurai Fight Club. «Седьмой Император» в Instagram под очевидными никами не найден.</p>
+ <div class="acc" id="klT"></div>
+</div></section>
+
+<section class="band" id="dva"><div class="in">
+ <h2>Два аккаунта растут вместе через соавторство</h2>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th></th><th>@aldiyar.sensei (личный)</th><th>Samurai Fight Club (клуб)</th></tr></thead>
+  <tbody>
+   <tr><td><b>Кто говорит</b></td><td>Ты, от первого лица</td><td>Клуб: «мы»</td></tr>
+   <tr><td><b>О чём</b></td><td>Твоя детская группа, методика, юмор, ценности тренера, твой путь</td><td>Все группы и тренеры, расписание, цены, турниры, аттестации, отзывы, сэнсэй</td></tr>
+   <tr><td><b>Цель</b></td><td>Доверие к тебе как к тренеру</td><td>Витрина: родитель зашёл, всё понял, записался</td></tr>
+   <tr><td><b>Частота</b></td><td>Ролик каждый день</td><td>4–5 постов в неделю и сторис</td></tr>
+  </tbody>
+ </table></div>
+ <div class="cols" style="margin-top:24px">
+  <div class="pt"><b>Соавторство.</b> При публикации: «Отметить людей» → «Пригласить соавтора». Пост один, но появляется в обоих профилях. Ролики о твоей группе публикуешь с личного, клуб ставишь соавтором. Ролики о клубе и сэнсэе публикуешь с клуба.</div>
+  <div class="pt"><b>Шапки ссылаются друг на друга.</b> Личный: «Тренер детской группы в @[ник клуба]». Клуб: «Детская группа 5–14: @aldiyar.sensei».</div>
+  <div class="pt"><b>Чего не делать.</b> Не выкладывать одно и то же двумя отдельными постами: аккаунты будут отбирать просмотры друг у друга. Не превращать клуб в «аккаунт Алдияра»: там должны быть сэнсэй, другие тренеры, взрослые группы.</div>
+ </div>
+ <h3 style="margin-top:28px">Шаблон подписи под постами клуба</h3>
+ <div class="tpl" id="tpl">Samurai Fight Club — [чему учим одной строкой] · дети и взрослые · 📍 Маскеу, 38а · 📞 WhatsApp для записи · Первая тренировка бесплатно</div>
+ <button id="copy" type="button">Скопировать шаблон</button>
+</div></section>
+
+<section class="band alt" id="procenty"><div class="in">
+ <h2>С нуля подписчиков нужно больше всего роликов для широкой аудитории</h2>
+ <div class="funnel" id="fun"></div>
+ <div class="legend"><span>■ Широкая аудитория: юмор, «жиза»</span><span>■ Доверие: ценности, сериал</span><span>■ Запись: анонсы, «есть места»</span></div>
+ <p style="margin-top:18px">Закрепи наверху профиля 3 ролика: знакомство, «Я пишу родителям после каждой тренировки» и анонс набора. Первые заявки придут от листовок и поста сэнсэя, и эти родители зайдут проверить твой профиль.</p>
+</div></section>
+
+<footer class="band"><div class="in mut">Данные: Apify (Instagram), 21.12.2026. Полные файлы в репозитории: reports/2026-12-21-instagram-karate-astana.md и content/instagram/examples-accounts.md.</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const top=[
+[867,'3.1 млн','ashihara_karate_academy','Смешной эмоциональный момент с соревнований','19 с',0],
+[823,'1.6 млн','astana_karate_tatsukan','«Цветы Tatsukan»: милый момент с детьми','4 с',0],
+[282,'1.0 млн','ashihara_karate_academy','«Развлекаемся после спаррингов»','50 с',0],
+[200,'714 тыс','ashihara_karate_academy','«Три фразы, которые лучше сказать ребёнку после поражения» — текст на экране','9 с',1],
+[170,'339 тыс','astana_karate_tatsukan','Смешной момент','—',0],
+[67,'697 тыс','karate_astana_dojo (Jenis)','«Узнали себя?» — жиза из жизни соревнований','29 с',1],
+[41,'425 тыс','karate_astana_dojo (Jenis)','Ролик с известным спортсменом','14 с',0],
+[28,'57 тыс','astana_karate_tatsukan','Тренерский юмор: «каждый тренер испытывал подобное»','10 с',1],
+[22,'65 тыс','karate.astanaa (IKIGAI)','«Неше түрлі ата-ана болады» — типы родителей на казахском','18 с',1],
+[20,'26 тыс','prime.karate','«Тренерский юмор — он такой»','9 с',1],
+[17,'22 тыс','astana_aidahar_karate','Если ребёнка буллят в школе','23 с',0],
+[16,'83 тыс','ortus.school','«Тренер должен не только требовать, но и понимать»','146 с',1],
+[16,'21 тыс','prime.karate','Мастер-класс олимпийской медалистки','37 с',0],
+[11,'22 тыс','astana_karate_tatsukan','«В этом деле выживает только тренер»','12 с',1],
+[8,'19 тыс','champion.qaz','CHAMPION челлендж','18 с',0],
+[7,'9 тыс','prime.karate','«Телефон не должен заменять ребёнку жизнь»','23 с',1],
+[6,'59 тыс','karate_astana_dojo (Jenis)','Сэмпай делает ката с завязанными глазами','27 с',0]];
+const heroRows=[top[0],top[3],top[5],top[8],top[11],[1,'~1–3 тыс','все клубы','Обычный пост «набор открыт»','',0]];
+const short={0:'Смешной момент на соревнованиях',3:'3 фразы ребёнку после поражения',5:'«Узнали себя?» — жиза',8:'Типы родителей (каз.)',11:'Тренер должен понимать'};
+document.getElementById('bars').innerHTML=heroRows.map((r,i)=>{const lbl=i<5?short[[0,3,5,8,11][i]]:r[3];const w=Math.max(r[0]/867*100,1.5);return `<div class="bar${r[5]?' hot':''}"><div><div class="t">${esc(lbl)} <i>· ${esc(r[2])}</i></div><div class="tr"><div class="f" style="width:${w}%"></div></div></div><div class="n">${r[0]}×</div></div>`}).join('');
+document.getElementById('topT').innerHTML=top.map(r=>`<tr><td class="num"><b>${r[0]}×</b></td><td class="num">${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td class="num">${esc(r[4])}</td></tr>`).join('');
+const ast=[
+['@astana_deti_karate («КайСар»)','31 300','—','—','Посты не собрались'],
+['@karate.qaz (КиокушинРю)','22 500','3.5','~2 700',''],
+['@karate_astana_dojo (Jenis)','16 800','28','~10 400','Самый активный и сильный, 20+ залов'],
+['@karate_astana_orda (ORDA)','12 400','8','~3 000',''],
+['@ashihara_karate_academy','8 000','2','~3 600','Ролики на 1–3 млн'],
+['@champion.qaz','5 000','7.6','~2 300',''],
+['@astana_karate_tatsukan','4 000','0.4','~2 000','13 филиалов, ролик на 1.6 млн'],
+['@karate.astanaa (IKIGAI)','2 700','1.2','~3 000',''],
+['@astana_aidahar_karate (AIDAHAR)','1 400','0.3','~1 300','Из-за него «Көк Айдаһар» пишем только полностью'],
+['@prime.karate','1 100','2.5','~1 300',''],
+['@nomad_dojo_astana','1 100','0.2','~1 300',''],
+['@ortus.school (дзюдо)','—','—','~5 200','Сильный контент про ценности тренера']];
+document.getElementById('astT').innerHTML=ast.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td class="num">${esc(r[1])}</td><td class="num">${esc(r[2])}</td><td class="num">${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('');
+const vy=[
+['Юмор и «жиза» залетают сильнее всего','Смешные моменты, «узнали себя?», тренерский юмор, типы родителей. В комментариях отмечают друзей, так ролик и разлетается.'],
+['Советы родителям текстом на экране','Набирают сотни тысяч. Коротко, 9–20 секунд, эмоциональная музыка.'],
+['Ценности тренера работают у родителей','«Требовать и понимать», «телефон не заменит жизнь». Это прямо про твою фишку.'],
+['Чужой авторитет','Мастер-класс от известного бойца. Для тебя это ролики с сэнсэем.'],
+['Зрелищный скилл','Ката вслепую, разбивание досок.'],
+['«Набор открыт» не залетает','На уровне обычного ролика. Анонс прячем внутрь полезного или смешного ролика.'],
+['Длина не важна','У роликов до 15 секунд и дольше минуты медиана одинаковая. Важны идея и первые 2 секунды.'],
+['Почти везде оригинальный звук','Не трендовая музыка, а голос тренера.'],
+['Казахский заходит не хуже русского','«Неше түрлі ата-ана болады» набрал в 22 раза больше обычного.']];
+document.getElementById('vy').innerHTML=vy.map(v=>`<div class="pt"><b>${esc(v[0])}.</b> ${esc(v[1])}</div>`).join('');
+const acc=(rows)=>rows.map(r=>`<div class="ac${r[3]?' bad':''}"><div><h3>${esc(r[0])}</h3><div class="m">${esc(r[1])}</div></div><div>${esc(r[2])}</div></div>`).join('');
+document.getElementById('trT').innerHTML=acc([
+['@omirbek_almagzhanov','Основатель Jenis · 17 300 · 3 поста в неделю','Шапка: «Руководитель · Тренер · Наставник · 4 дан · Воспитываю дисциплину, уверенность» и ссылка на клуб. Почти все ролики клуба выходят в соавторстве с ним, поэтому личный аккаунт и клуб растут вместе.'],
+['@_aitbaev_kuka_','Тренер Jenis · 1 400 · 1–2 поста в неделю','У обычного тренера лайков на пост почти столько же, сколько у клуба с 17 тыс подписчиков (медиана ~200 против ~215).'],
+['@senseidavida','Sensei David, США · 23 300','Шапка тренера-основателя: «37 лет в боевых искусствах · растим уверенных детей и лидеров · основатель клуба». Детский тренер с большим личным брендом.'],
+['@karatebyjesse','Jesse Enkamp, Швеция · 182 000','Самый известный карате-блогер мира: техника, история, юмор, 1.7 млн на YouTube. Источник идей для обучающих роликов.'],
+['@_khazhmuratov_','Основатель Ashihara Academy, Астана · не проверялся','Указан в шапке клуба как основатель. У клуба ролики на 1–3 млн.']]);
+document.getElementById('klT').innerHTML=acc([
+['@karate_astana_dojo','Jenis · 16 800 · 28 постов в неделю','Конвейер роликов, соавторство с тренерами, одна подпись-шаблон под каждым постом, все адреса, «подберём зал рядом с домом».'],
+['@ortus.school','Дзюдо, Астана · 6 100 · 14 в неделю','Самая понятная шапка: 3 адреса и WhatsApp «для записи на секцию». Сильный контент о ценностях тренера.'],
+['@ashihara_karate_academy','Астана · 8 000 · 2 в неделю','Постят редко, но юмор с тренировок набирает 0.7–3 млн. Шапка: «1000+ учеников · основатель · приходи на пробную».'],
+['@warrior_academy','ОАЭ · 31 300','«Building confident kids, ages 2 to 18». Как продавать характер ребёнка, а не драки.'],
+['@karatekidmartialarts','Дубай · 12 500','8 филиалов, все адреса прямо в шапке. Так может выглядеть «Көк Айдаһар» с филиалами.'],
+['@atamartialarts','США, сеть · 30 000 · 17 в неделю','Как ведёт аккаунт большая сеть.'],
+['@prokyokushin','Медиа о кёкусин · 213 000','Не клуб, а медиа турниров. Источник роликов для вдохновения.'],
+['@premiermartialarts','Франшиза, США · 4 300 · пример как не надо','У большой франшизы медиана 2 лайка на пост. Корпоративный контент без людей не работает.',1]]);
+const fun=[['До 5 января',70,20,10],['5–16 января, набор',40,30,30],['После открытия',50,35,15]];
+document.getElementById('fun').innerHTML=fun.map(f=>`<div class="fr"><div class="lbl">${esc(f[0])}</div><div class="stk"><div class="s1" style="width:${f[1]}%">${f[1]}%</div><div class="s2" style="width:${f[2]}%">${f[2]}%</div><div class="s3" style="width:${f[3]}%">${f[3]}%</div></div></div>`).join('');
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('tpl').textContent);btn.textContent='Скопировано'}catch(e){btn.textContent='Выдели текст и скопируй вручную'}setTimeout(()=>btn.textContent='Скопировать шаблон',2500)});
+}
+</script>
+</body>
+</html>
